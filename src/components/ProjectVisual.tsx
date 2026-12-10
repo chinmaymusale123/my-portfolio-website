@@ -221,6 +221,58 @@ export function ProjectVisual({ type, compact = false }: ProjectVisualProps) {
     );
   }
 
+  if (type === 'duewise') {
+    return (
+      <div
+        className={`relative w-full ${heightClass} overflow-hidden rounded-xl border border-slate-200 bg-slate-50 text-slate-900`}
+        aria-hidden="true"
+      >
+        <svg viewBox="0 0 480 220" className="h-full w-full" fill="none">
+          <defs>
+            <pattern id="duewise-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+              <path d="M 24 0 L 0 0 0 24" stroke="#E2E8F0" strokeWidth="0.9" />
+            </pattern>
+          </defs>
+          <rect width="480" height="220" fill="url(#duewise-grid)" />
+          <rect x="28" y="34" width="424" height="152" rx="10" fill="#FFFFFF" stroke="#CBD5E1" strokeWidth="1.5" />
+          <rect x="28" y="34" width="108" height="152" rx="10" fill="#F8FAFC" />
+          <line x1="136" y1="34" x2="136" y2="186" stroke="#E2E8F0" />
+          <text x="44" y="60" fill="#1E293B" fontSize="11" fontWeight="600" fontFamily="Plus Jakarta Sans, sans-serif">
+            DUEWISE
+          </text>
+          <text x="44" y="90" fill="#64748B" fontSize="9" fontFamily="JetBrains Mono, monospace">
+            THIS WEEK
+          </text>
+          <rect x="44" y="102" width="76" height="7" rx="3.5" fill="#DBEAFE" />
+          <rect x="44" y="102" width="51" height="7" rx="3.5" fill="#2563EB" />
+          <text x="44" y="128" fill="#64748B" fontSize="9" fontFamily="JetBrains Mono, monospace">
+            PROGRESS
+          </text>
+          <text x="44" y="149" fill="#0F172A" fontSize="15" fontWeight="600" fontFamily="Plus Jakarta Sans, sans-serif">
+            68%
+          </text>
+          <text x="156" y="57" fill="#0F172A" fontSize="11" fontWeight="600" fontFamily="Plus Jakarta Sans, sans-serif">
+            PRIORITY ASSIGNMENTS
+          </text>
+          <rect x="156" y="70" width="274" height="32" rx="5" fill="#FFF7ED" stroke="#FED7AA" />
+          <circle cx="171" cy="86" r="4" fill="#F97316" />
+          <text x="183" y="90" fill="#334155" fontSize="9.5" fontFamily="Plus Jakarta Sans, sans-serif">
+            Research paper · Due tomorrow
+          </text>
+          <rect x="156" y="109" width="274" height="32" rx="5" fill="#EFF6FF" stroke="#BFDBFE" />
+          <circle cx="171" cy="125" r="4" fill="#2563EB" />
+          <text x="183" y="129" fill="#334155" fontSize="9.5" fontFamily="Plus Jakarta Sans, sans-serif">
+            Problem set · 3 days left
+          </text>
+          <rect x="156" y="150" width="274" height="23" rx="5" fill="#F0FDF4" />
+          <text x="168" y="165" fill="#15803D" fontSize="9" fontFamily="JetBrains Mono, monospace">
+            AI COACH · NEXT: REVIEW LECTURE NOTES
+          </text>
+        </svg>
+      </div>
+    );
+  }
+
   return (
     <div
       className={`relative w-full ${heightClass} overflow-hidden rounded-xl border border-slate-200 bg-slate-50 text-slate-900`}
