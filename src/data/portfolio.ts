@@ -12,7 +12,7 @@ export interface ProjectItem {
   highlights: string[];
   tech: string[];
   featured?: boolean;
-  visualType: 'geore' | 'radiation' | 'cansat' | 'sarathi' | 'arena';
+  visualType: 'geore' | 'radiation' | 'cansat' | 'sarathi' | 'arena' | 'duewise';
 }
 
 export interface SkillDomain {
@@ -71,9 +71,9 @@ export const HIGHLIGHTS_STRIP = [
     detail: '1st in Branch · 2nd Overall',
   },
   {
-    value: '5',
+    value: '6',
     label: 'Engineering Projects',
-    detail: 'Space, Geospatial, Robotics & AI',
+    detail: 'Space, Geospatial, Robotics, AI & Web',
   },
   {
     value: '9',
@@ -253,6 +253,24 @@ export const PROJECTS: ProjectItem[] = [
       'Iterative bench testing and mechanical troubleshooting under competition constraints',
     ],
     tech: ['Arduino', 'Sensors', 'Motors', 'Mechanical design', 'Robotics'],
+  },
+  {
+    id: 'duewise',
+    index: '06',
+    title: 'DueWise',
+    subtitle: 'Academic productivity and AI-powered study planning for university students',
+    context: 'Personal project',
+    role: 'Full-Stack Developer',
+    categories: ['ai-web'],
+    visualType: 'duewise',
+    summary:
+      'DueWise is a full-stack academic productivity web app built for university students to track assignment deadlines, balance weekly study workloads, and monitor semester progress. It combines a priority-driven dashboard, interactive calendar, workload analytics, and deadline reminders with a Gemini-powered AI study coach that recommends what to tackle first and generates actionable study blocks—backed by React, TypeScript, Tailwind CSS, Express, and Supabase authentication with row-level security.',
+    highlights: [
+      'Priority-driven dashboard, interactive calendar, workload analytics, and deadline reminders for semester planning',
+      'Gemini-powered study coach recommends what to tackle first and generates actionable study blocks',
+      'Full-stack implementation using Supabase authentication and row-level security',
+    ],
+    tech: ['React', 'TypeScript', 'Tailwind CSS', 'Express', 'Supabase', 'Gemini AI'],
   },
 ];
 
